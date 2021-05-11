@@ -1,3 +1,3 @@
 Welcome to the freecol wiki!
 
-![partida-freecol](https://imgur.com/qoZKgPg)
+![partida-freecol](https://i.imgur.com/qoZKgPg.jpg)
